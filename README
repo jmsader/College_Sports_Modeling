@@ -1,5 +1,15 @@
 Sports markets strategy development and evaluation tool
 
+RESULTS:
+Momentum strategies held up modestly in college sports, especially college football,
+but not in the professional leagues (NFL, MLB, NBA, NHL).
+
+HOW STRATEGIES ARE JUDGED:
+For each market, strategy parameters are grid-searched on a training split of teams,
+then tested on the held-out teams against a random baseline that bets $1 on a random side.
+Returns are bootstrapped over the held-out teams, and significance comes from a paired
+t-test and a permutation test. Per-market results and plots are written to the out directory.
+
 FIRST:
 ./setup
 
